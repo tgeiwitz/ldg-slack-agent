@@ -1,0 +1,9 @@
+{
+    "name": "ldg-slack-agent",
+    "version": "1.0.0",
+    "description": "WooDelivery task update Slack bot via Netlify Functions",
+    "dependencies": {
+          "@slack/bolt": "^3.17.1",
+          "axios": "^1.6.0"
+    }
+}
